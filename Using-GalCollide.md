@@ -65,6 +65,7 @@ Copy outputs (writename*) to your ChaNGa working directory and run! The final ti
 ## Using CHaNGa to integrate GalCollide outputs
 ### Running ChaNGa
 ./charmrun +p 4 ./ChaNGa writename.param
+ChaNGa will output tipsy snapshots and a variety of log files. If the director is included, as it is specified by default to be in the .param, ChaNGa will also output a "movie" in the form of .ppm files.
 
 ### Running ChaNGa in parallel. (MOX HYAK)
 See ChaNGa documentation for build instructions. \
@@ -72,7 +73,7 @@ module load gcc_4.8.5-impi_2017 \
 mpirun ./ChaNGa writename.param
 
 ---
-Once finished, you can place the ChaNGa output files into the data directory and run MakeMovie to create a .gif of the collision, which will be saved in the Animations directory.
+Once finished, you can place the ChaNGa output files into the data directory and run MakeMovie.py to create a .gif of the interaction, which will be saved in the Animations directory.
 
 ## Transforming to observation frame:
 Move your ChaNGa outputs to the Data directory. To transform a tipsy snapshot 
