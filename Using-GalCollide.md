@@ -53,12 +53,18 @@ writename.tipsy.param \
 writename.tipsy.director \
 writename.tipsy.info
 
-Copy outputs (writename*) to your ChaNGa working directory and run!
+Copy outputs (writename*) to your ChaNGa working directory and run! The final tipsy snapshot that is output is at the time since first perigalacticon passage specified in the Parameters.py file.
 
 ## Using CHaNGa to integrate GalCollide outputs
+### Running ChaNGa
+./charmrun +p 4 ./ChaNGa writename.param
 
-The final tipsy snapshot that is output is at the time since first perigalacticon passage specified in the Parameters.py file.
+### Running ChaNGa in parallel.(MOX HYAK)
+See ChaNGa documentation for build instructions. 
+module load gcc_4.8.5-impi_2017
+mpirun ./ChaNGa writename.param
 
+---
 Once finished, you can place the ChaNGa output files into the data directory and run MakeMovie to create a .gif of the collision, which will be saved in the Animations directory.
 
 ## Transforming to observation frame:
