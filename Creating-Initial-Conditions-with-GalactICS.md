@@ -34,3 +34,6 @@ then \
 **make galaxy**
 
 If you need to make changes to your model, run **make clean** and build the galaxy again. Again, in order to output model in tipsy format set OutputTipsyFile=1 in GalaxyModel file.
+
+## Example: Creating an initial condition with a gas halo
+
