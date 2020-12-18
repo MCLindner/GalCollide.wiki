@@ -10,6 +10,63 @@ Position and velocity space representations of the Privon et al. Identikit simul
 ### Setup
 The GalCollide initial condition was created using a simple Milky Way model for both galaxies. This model is the default "MW" model that is included with GalactICS, and is composed of a Sersic bulge, exponential disk, and a cuspy halo.
 
+The parameters given by Privon et. al. were copied into GalCollide's Parameters.py file:
+<pre>
+#!/usr/bin/env python
+
+import pynbody
+
+# Paths to tipsy files for galaxy models
+Gal1 = pynbody.load('./InitialConditions/GasHaloICV3')
+Gal2 = pynbody.load('./InitialConditions/GasHaloICV3')
+
+# dDelta for changa param file
+dDelta = .01
+
+# Perigalactic distance in kpc
+d_perigalactic = 14.8
+
+# Initial separation distance in kpc
+initial_separation = 10**2
+
+# Eccentricity of system
+eccentricity = 0.99
+
+# Time in Myr since first perigalacticon passage of desired output snapshot
+time = 175
+
+# Output file name
+writename = "MiceGasHaloV3"
+
+# Euler angles to transform each galaxy by
+W1, w1, i1 = 0, 4.10152, 0.261799
+W2, w2, i2 = 0, 3.49066, 0.436332
+
+# Transform galaxies by Euler angles
+transform = True
+</pre>
+
+The from GalCollide was then integrated using ChaNGa. The tipsy snapshot output from ChaNGa was then transformed to the observation frame with viewing angles specified in the ObservationParameters.py file:
+<pre>
+#!/usr/bin/env python
+
+import pynbody
+
+# Tipsy snapshot to transform into observation frame
+snapshot = pynbody.load('./Data/TheMiceV3.tipsy.002601')
+
+# Length scale factor
+L = 39.5
+
+# Velocity scale factor
+V = 165
+
+# Viewing angle relative to orbital plane
+thetax = 1.36136
+thetay = -0.767945
+thetaz = -2.26893
+</pre>
+
 ### Results
 ![Plots](https://github.com/MCLindner/GalCollide/blob/master/Images/PosVelDiagram.png)
 There does seem to be some discrepancy between the GalCollide and Identikit. Refinement of the galaxy models used in the initial condition is likely required. Our model was far lighter than you would expect of a typical Milky-Way type galaxy, and contains a higher mass fraction of dark matter than the Privon et al. model.
