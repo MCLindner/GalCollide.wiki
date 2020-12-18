@@ -1,3 +1,5 @@
+GalCollide is designed to place tipsy snapshots of galaxy models into an initial condition for a collision. One way to build these models is with GalactICS. GalactICS creates self-consistent galaxy models and allows the user to define their own based on a number of parameters.
+
 ## Using a pre-made model
 
 Navigate to the ./models directory and then to the model of your choice.
