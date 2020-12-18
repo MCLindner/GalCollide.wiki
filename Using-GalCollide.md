@@ -1,6 +1,12 @@
-## Running GalCollide
+GalCollide combines galaxy models to create an initial condition for a collision. Two given galaxy models are placed in a Keplerian orbit defined by orbital parameters, and combined into a tipsy snapshot. This snapshot can then be integrated using ChaNGA.
 
-GalCollide combining galaxy models to create an initial condition for a collision. Simply place the desired galaxy models in InitialConditions directory and specify their file names in Parameters.py. The output file name is specified along with orbital parameters in Parameters.py 
+GalCollide currently supports stars, dark matter, and gas.
+
+GalCollide also includes a tool for transforming a tipsy snapshot into observation coordinates.
+
+
+## Running GalCollide
+Simply place the desired galaxy models in InitialConditions directory and specify their file names in Parameters.py. The output file name is specified along with orbital parameters in Parameters.py 
 
 ### Example Parameters.py file:
 <pre>
@@ -49,11 +55,13 @@ writename.tipsy.info
 
 Copy outputs (writename*) to your ChaNGa working directory and run!
 
+## Using CHaNGa to integrate GalCollide outputs
+
 The final tipsy snapshot that is output is at the time since first perigalacticon passage specified in the Parameters.py file.
 
 Once finished, you can place the ChaNGa output files into the data directory and run MakeMovie to create a .gif of the collision, which will be saved in the Animations directory.
 
-### Transforming to observation frame:
+## Transforming to observation frame:
 Move your ChaNGa outputs to the Data directory. To transform a tipsy snapshot 
 (writename.tipsy) into the observation frame of reference, specify viewing angles and scaling factors in ObservationParameters.py. 
 
