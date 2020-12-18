@@ -1,4 +1,4 @@
-GalCollide is designed to place tipsy snapshots of galaxy models into an initial condition for a collision. One way to build these models is with GalactICS. GalactICS creates self-consistent galaxy models and allows the user to define their own based on a number of parameters.
+GalCollide is designed to place tipsy snapshots of galaxy models into an initial condition for a collision. One way to build these models is with GalactICS. GalactICS creates self-consistent galaxy models and allows the user to define their own based on a number of physical parameters.
 
 ## Using a pre-made model
 
@@ -15,7 +15,6 @@ In order to output model in tipsy format set **OutputTipsyFile=1** in the Galaxy
 ## Creating a custom galaxy model
 Navigate to the ./models/Usermodel folder. 
 The Galaxy Model file contains list of parameter files for different components. For example,
-
 <pre>                      
 #List of Parameter Files for components
 Component=GasDisk.param
