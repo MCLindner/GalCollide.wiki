@@ -8,7 +8,7 @@ Position and velocity space representations of the Privon et al. Identikit simul
 ![Plots](https://github.com/MCLindner/GalCollide/blob/master/Images/Plots)
 
 ### Setup
-The GalCollide initial condition was created using a simple Milky Way model for both galaxies. This model is the default "MW" model that is included with GalactICS, and is composed of a Sersic bulge, exponential disk, and a cuspy halo.
+The GalCollide initial condition was created using a simple Milky Way model for both galaxies. This model is the default "MW" model that is included with GalactICS, and is composed of a Sersic bulge, exponential disk, and a cuspy halo. This model can also be found in the GalCollide initial conditions directory.
 
 The parameters given by Privon et. al. were copied into GalCollide's Parameters.py file:
 <pre>
