@@ -1,4 +1,4 @@
-## The Mice
+## Recreating The Mice
 A self consistent simulation of The Mice was conducted by Privon et al. The goal of this experiment is to recreate these results using the GalCollide interaction code to set up the initial condition.
 
 ![Plots](https://github.com/MCLindner/GalCollide/blob/master/Images/Plots)
