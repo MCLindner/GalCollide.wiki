@@ -59,7 +59,7 @@ Copy outputs (writename*) to your ChaNGa working directory and run! The final ti
 ### Running ChaNGa
 ./charmrun +p 4 ./ChaNGa writename.param
 
-### Running ChaNGa in parallel.(MOX HYAK)
+### Running ChaNGa in parallel. (MOX HYAK)
 See ChaNGa documentation for build instructions. 
 module load gcc_4.8.5-impi_2017
 mpirun ./ChaNGa writename.param
