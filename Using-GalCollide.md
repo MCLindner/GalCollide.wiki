@@ -1,4 +1,4 @@
-GalCollide combines galaxy models to create an initial condition for a collision. Two given galaxy models are placed in a Keplerian orbit defined by orbital parameters, and combined into a tipsy snapshot. This snapshot can then be integrated using ChaNGA.
+GalCollide combines galaxy models to create an initial condition for a collision. Two given galaxy models are placed in a Keplerian orbit defined by orbital parameters, and combined into a tipsy snapshot. This snapshot can then be integrated using ChaNGa.
 
 GalCollide currently supports stars, dark matter, and gas.
 
@@ -48,10 +48,17 @@ transform = True
 </pre>
 
 ### Outputs:
-writename.tipsy \
-writename.tipsy.param \
-writename.tipsy.director \
-writename.tipsy.info
+**writename.tipsy** \
+This is the tipsy snapshot of the interacting galaxies.
+
+**writename.tipsy.param** \
+This file contains integration parameters for ChaNGa. See ChaNGa documentation for more information. 
+
+**writename.tipsy.director** \
+The director file allows ChaNGa to output a "movie" of the interacting galaxies. See ChaNGa documentation for more information. 
+
+**writename.tipsy.info** \
+The info file contains useful things such as the dynamical mass of the system.
 
 Copy outputs (writename*) to your ChaNGa working directory and run! The final tipsy snapshot that is output is at the time since first perigalacticon passage specified in the Parameters.py file.
 
