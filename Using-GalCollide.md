@@ -1,4 +1,4 @@
-GalCollide combines galaxy models to create an initial condition for a collision. Two given galaxy models are placed in a Keplerian orbit defined by orbital parameters, and combined into a tipsy snapshot. This snapshot can then be integrated using ChaNGa.
+GalCollide combines galaxy models to create an initial condition for a collision. Two given galaxy models are placed in a Keplerian orbit defined by various orbital parameters, and combined into a tipsy snapshot. This snapshot can then be integrated using ChaNGa.
 
 GalCollide currently supports stars, dark matter, and gas.
 
