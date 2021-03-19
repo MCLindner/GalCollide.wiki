@@ -1,6 +1,6 @@
 GalCollide combines galaxy models to create an initial condition for a collision. Two given galaxy models are placed in a Keplerian orbit defined by various orbital parameters, and combined into a tipsy snapshot. This snapshot can then be integrated using ChaNGa.
 
-GalCollide currently supports stars, dark matter, and gas.
+GalCollide currently supports stars, dark matter, and gas. If the initial conditions do contain gas, GalCollide will automatically account for it. Note that gas is not scale free.
 
 GalCollide also includes a tool for transforming a tipsy snapshot into observation coordinates.
 
@@ -32,6 +32,9 @@ eccentricity = 0.99
 
 # Time in Myr since first perigalacticon passage of desired output snapshot
 time = 250
+
+# Dynamical mass of the system in kg
+mDyn =  1.312687200755e+42
 
 # Output file name
 writename = "TheMice.tipsy"
