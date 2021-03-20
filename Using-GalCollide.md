@@ -82,6 +82,7 @@ Once finished, you can place the ChaNGa output files into the data directory and
 Move your ChaNGa outputs to the Data directory. To transform a tipsy snapshot 
 (writename.tipsy) into the observation frame of reference, specify viewing angles in ObservationParameters.py. These viewing angles are the typical Euler angles relative to the orbital frame.
 
+<pre>
 xmat = np.matrix([[1.0,  0.0,  0.0],
                   [0.0,  c_x,  s_x],
                   [0.0, -s_x,  c_x]])
@@ -96,6 +97,7 @@ zmat = np.matrix([[c_z,  s_z,  0.0],
 
 tmp1 = np.matmul(xmat, ymat)
 rmat = np.matmul(zmat, tmp1)
+</pre>
 
 The (x,y,z) and (vx, vy, vz) of each particle are then transformed by the rotation matrix rmat.
 
