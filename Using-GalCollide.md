@@ -6,7 +6,7 @@ GalCollide also includes a tool for transforming a tipsy snapshot into observati
 
 
 ## Running GalCollide
-Simply place the desired galaxy models in InitialConditions directory and specify their file names in Parameters.py. The output file name is specified along with orbital parameters in Parameters.py 
+Simply place the desired galaxy models in InitialConditions directory and specify their file names in Parameters.py. The output file name is specified along with orbital parameters in Parameters.py. Next, run **GalCollide.py** to create the initial condition snapshot and other output files.
 
 ### Example Parameters.py file:
 <pre>
@@ -51,19 +51,19 @@ transform = True
 </pre>
 
 ### Outputs:
-**writename.tipsy** \
+* **writename.tipsy** \
 This is the tipsy snapshot of the interacting galaxies.
 
-**writename.tipsy.param** \
+* **writename.tipsy.param** \
 This file contains integration parameters for ChaNGa. See ChaNGa documentation for more information. 
 
-**writename.tipsy.director** \
+* **writename.tipsy.director** \
 The director file allows ChaNGa to output a "movie" of the interacting galaxies. See ChaNGa documentation for more information. 
 
-**writename.tipsy.info** \
+* **writename.tipsy.info** \
 The info file contains useful things such as the dynamical mass of the system.
 
-Copy outputs (writename*) to your ChaNGa working directory and run! The final tipsy snapshot that is output is at the time since first perigalacticon passage specified in the Parameters.py file.
+Copy outputs (writename*) to your ChaNGa working directory and run your simulation! The final tipsy snapshot that is output is at the time since first perigalacticon passage specified in the Parameters.py file.
 
 ## Using CHaNGa to integrate GalCollide outputs
 ### Running ChaNGa
@@ -72,9 +72,9 @@ ChaNGa will output tipsy snapshots and a variety of log files. If the director i
 
 ### Running ChaNGa in parallel. (MOX HYAK)
 See ChaNGa documentation for machine specific build instructions. \
-To use ChaNGa in parallel, run
-**module load gcc_4.8.5-impi_2017 \**
-**mpirun ./ChaNGa writename.param**
+To use ChaNGa in parallel, run \
+**module load gcc_4.8.5-impi_2017** \
+**mpirun ./ChaNGa writename.param** 
 
 
 Once finished, you can place the ChaNGa output files into the data directory and run **MakeMovie.py** to create a .gif of the interaction, which will be saved in the Animations directory.
