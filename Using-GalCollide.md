@@ -99,7 +99,7 @@ tmp1 = np.matmul(xmat, ymat)
 rmat = np.matmul(zmat, tmp1)
 </pre>
 
-The (x,y,z) and (vx, vy, vz) of each particle are then transformed by the rotation matrix rmat.
+The (x, y, z) and (vx, vy, vz) of each particle are then transformed by the rotation matrix rmat.
 
 Example ObservationParameters.py file:
 
