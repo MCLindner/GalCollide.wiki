@@ -79,8 +79,8 @@ mpirun ./ChaNGa writename.param
 Once finished, you can place the ChaNGa output files into the data directory and run MakeMovie.py to create a .gif of the interaction, which will be saved in the Animations directory.
 
 ## Transforming to observation frame:
-Move your ChaNGa outputs to the Data directory. To transform a tipsy snapshot 
-(writename.tipsy) into the observation frame of reference, specify viewing angles in ObservationParameters.py. These viewing angles are the typical Euler angles relative to the orbital frame.
+Move your ChaNGa outputs to the Data directory (or wherever, just specify the path in ObservationParameters.py). To transform a tipsy snapshot 
+(writename.tipsy) into the observation frame of reference, specify viewing angles in ObservationParameters.py. These viewing angles are the typical Euler angles relative to the orbital frame, and are defined as follows:
 
 <pre>
 xmat = np.matrix([[1.0,  0.0,  0.0],
