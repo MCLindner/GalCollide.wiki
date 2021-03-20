@@ -2,7 +2,7 @@ GalCollide combines galaxy models to create an initial condition for a collision
 
 GalCollide currently supports stars, dark matter, and gas. If the initial conditions do contain gas, GalCollide will automatically account for it. Note that gas is not scale free.
 
-GalCollide also includes a tool for transforming a tipsy snapshot into observation coordinates.
+GalCollide also includes a tool for transforming a tipsy snapshot into observation coordinates by transforming them by the typical _Euler angles_.
 
 
 ## Running GalCollide
@@ -80,7 +80,24 @@ Once finished, you can place the ChaNGa output files into the data directory and
 
 ## Transforming to observation frame:
 Move your ChaNGa outputs to the Data directory. To transform a tipsy snapshot 
-(writename.tipsy) into the observation frame of reference, specify viewing angles and scaling factors in ObservationParameters.py. 
+(writename.tipsy) into the observation frame of reference, specify viewing angles in ObservationParameters.py. These viewing angles are the typical Euler angles relative to the orbital frame.
+
+xmat = np.matrix([[1.0,  0.0,  0.0],
+                  [0.0,  c_x,  s_x],
+                  [0.0, -s_x,  c_x]])
+
+ymat = np.matrix([[c_y,  0.0, -s_y],
+                  [0.0,  1.0,  0.0],
+                  [s_y,  0.0,  c_y]])
+
+zmat = np.matrix([[c_z,  s_z,  0.0],
+                  [-s_z, c_z,  0.0],
+                  [0.0,  0.0,  1.0]])
+
+tmp1 = np.matmul(xmat, ymat)
+rmat = np.matmul(zmat, tmp1)
+
+The (x,y,z) and (vx, vy, vz) of each particle are then transformed by the rotation matrix rmat.
 
 Example ObservationParameters.py file:
 
