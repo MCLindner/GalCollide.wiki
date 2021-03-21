@@ -49,7 +49,7 @@ transform = True
 
 The mass, velocity, and temperature of each particle is scaled to meet the desired dynamical mass.
 
-The rotation matrix for transforming each galaxy are defined as follows:
+The rotation matrix for transforming each galaxy by the defined Euler angles is defined as follows:
 <pre>
 c_a = np.cos(a)
 c_b = np.cos(b)
