@@ -48,6 +48,8 @@ transform = True
 </pre>
 
 ### Parameter definitions:
+The galaxies are placed in an orbit defined by the perigalactic distance of the system, their initial separation, the eccentricity of the system, and the masses of the galaxies. 
+
 The final tipsy snapshot that is output is at the specified time since first perigalacticon passage.
 
 The mass, velocity, and temperature of each particle is scaled to meet the desired dynamical mass.
