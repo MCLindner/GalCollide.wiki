@@ -47,6 +47,36 @@ Omega2, w2, i2 = 0, 3.49066, 0.436332
 transform = True
 </pre>
 
+The mass, velocity, and temperature of each particle is scaled to meet the desired dynamical mass.
+
+The rotation matrix for transforming each galaxy are defined as follows:
+<pre>
+c_a = np.cos(a)
+c_b = np.cos(b)
+c_g = np.cos(g)
+
+s_a = np.sin(a)
+s_b = np.sin(b)
+s_g = np.sin(g)
+
+amat = np.matrix([[c_a,  s_a,  0.0],
+                  [-s_a, c_a,  0.0],
+                  [0.0,  0.0,  1.0]])
+
+bmat = np.matrix([[1.0,  0.0,  0.0],
+                  [0.0,  c_b,  s_b],
+                  [0.0, -s_b,  c_b]])
+
+gmat = np.matrix([[c_g,  s_g,  0.0],
+                  [-s_g, c_g,  0.0],
+                  [0.0,  0.0,  1.0]])
+
+tmp1 = np.matmul(amat, bmat)
+rmat = np.matmul(tmp1, gmat)
+</pre>
+
+with a = Omega, b = i, and g = w. The rotation matrix is then applied on each particle in the system.
+
 ### Outputs:
 * _**writename.tipsy**_ \
 This is the tipsy snapshot of the interacting galaxies.
