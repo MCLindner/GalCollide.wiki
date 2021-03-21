@@ -2,7 +2,7 @@ GalCollide combines galaxy models to create an initial condition for a collision
 
 GalCollide currently supports stars, dark matter, and gas. If the initial conditions do contain gas, GalCollide will automatically account for it. Note that gas is not scale free.
 
-GalCollide also includes a tool for transforming a tipsy snapshot into observation coordinates by transforming them by the typical _Euler angles_.
+GalCollide also includes a tool for transforming a tipsy snapshot into observation coordinates by transforming them by the typical _Euler angles_. Additionally, GalCollide includes a tool for creating animated .gif files from the .ppm files output by ChaNGa.
 
 
 ## Running GalCollide
