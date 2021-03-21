@@ -34,7 +34,7 @@ As before, to build the galaxy run \
 then \
 **make galaxy**
 
-If you need to make changes to your model, run **make clean** and build the galaxy again. Again, in order to output model in tipsy format set OutputTipsyFile=1 in GalaxyModel file.
+If you need to make changes to your model, run **make clean** and build the galaxy again. Again, in order to output model in tipsy format set OutputTipsyFile=1 in the _GalaxyModel_ file.
 
 ## Example: Creating an initial condition with a gas halo
 The goal of this example is to create a galaxy model with a gaseous halo. We want this model to follow typically cosmologies, containing 84% dark matter. We start by copying all the files from the pre-made M31c_gashalo model directory to a Usermodel directory. It is useful to first generate the model, and load the snapshot into a Jupyter notebook using Pynbody in order to find the relative fraction of baryons to dark matter. From there, we can adjust them to the ratio we desire. This process, however, can be cumbersome and somewhat unintuitive. 
