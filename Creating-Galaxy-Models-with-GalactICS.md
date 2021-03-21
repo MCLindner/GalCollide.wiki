@@ -114,4 +114,29 @@ softening_radius=0.10
 </pre>
 
 ## Units
+Units can be changed in _Units.param_, and default to G=1 simulation units.
+An useful output to reference is Model_Summary
+<pre>
+Galaxy Model generated on host michael-manjaro
+----------
 
+----------
+Natural Units assuming G=1:
+[Length]  : 1 kpc
+[Time]    : 9.77792e+06 yr
+[Velocity]: 100 km/s
+[Mass]    : 2.32503e+09 solar masses
+----------
+
+Grid Parameters
+----------
+Radial range:     r0=1e-05 to r1=100000
+Number of decades             : NDecades=10
+Number of divisions per decade: NPerDecade=200
+Number of radialbins          : NRadialBins=2000
+----------
+
+Components
+----------
+NComponents: 4
+</pre>
