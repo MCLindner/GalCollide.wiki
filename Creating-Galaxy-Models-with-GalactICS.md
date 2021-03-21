@@ -114,7 +114,7 @@ softening_radius=0.10
 </pre>
 
 ## Units
-Units can be changed in _Units.param_, and default to G=1 simulation units.
+Length and velocity units can be changed in _Units.param_, and default to G=1 simulation units.
 An useful output to reference is Model_Summary
 <pre>
 Galaxy Model generated on host michael-manjaro
