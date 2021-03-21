@@ -1,4 +1,5 @@
-## Recreating The Mice
+# Recreating The Mice
+## First Attempt - Stars and Dark Matter Only
 A self consistent simulation of The Mice, NGC 4676, was conducted by Privon et al. in _Dynamical Modeling of Galaxy Mergers Using Identikit (2013)._   Identikit uses a combination of N-Body and particle simulations to enable rapid exploration of the parameter space of galaxy mergers. The goal of this experiment is to recreate these results using the GalCollide interaction code to set up the initial condition for completely self-consistent N-Body simulation, and recreate the results from Privon et al.
 
 Orbital parameters and viewing angles are specified in this study as:
