@@ -43,10 +43,12 @@ The important files to look at during this process are Halo.param and GasHalo.pa
 
 The total mass of dark matter is proportional to the scale velocity. The total mass of gas is a little more complicated, as it depends both on the sound speed and central density. 
 
-None of these quantities are independent of one another, and there seem to be some strange behavior with the sound speed in particular, but in general the masses of dark matter and gas very as described. Below is a plot of the relationships found during the generation of this example model:
+None of these quantities are independent of one another, and there seem to be some strange behavior with the sound speed in particular, but in general the masses of dark matter and gas very as described. Below are plots of the relationships found during the generation of this example model:
 
+Central density relationship:
 ![Plots](https://github.com/MCLindner/GalCollide/blob/master/Images/CentralDensityvMass.png)
 
+Sound speed relationship:
 ![Plots](https://github.com/MCLindner/GalCollide/blob/master/Images/SoundSpeedvMass.png)
 
 Regardless of any strange behavior, the generated models should be stable over time, and as long as you reach the mass ratios you desire, everything should work well. After much tweaking, we were able to successfully generate a model with 84% dark matter using the following parameter files: 
