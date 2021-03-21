@@ -9,6 +9,8 @@ Position and velocity space representations of the Privon et al. Identikit simul
 
 ## First Attempt - Stars and Dark Matter Only
 ### Setup
+Note - this experiment was conducted before mass scaling was introduced to GalCollide.
+
 The GalCollide initial condition was created using a simple Milky Way model for both galaxies. This model is the default "MW" model that is included with GalactICS, and is composed of a Sersic bulge, exponential disk, and a cuspy halo. This model can also be found in the GalCollide initial conditions directory.
 
 The parameters given by Privon et. al. were copied into GalCollide's Parameters.py file:
@@ -86,3 +88,6 @@ This seems promising for GalCollides ability to set up initial conditions for se
 Going forward, this simulation will be repeated using a model with a gas halo and a lower mass fraction of dark matter.
 
 ## Adding in Gas
+
+A galaxy model was created consisting of a Sersic bulge, an exponential stellar disk, a cuspy dark matter halo, and a gas halo. This model was composed of 84% dark matter, as described in the GalactICs section of this wiki. This model was used as both galaxy models within GalCollide to setup a collision to reattempt a recreation of The Mice.
+
