@@ -46,6 +46,8 @@ Omega2, w2, i2 = 0, 3.49066, 0.436332
 # Transform galaxies by Euler angles
 transform = True
 </pre>
+
+### Parameter definitions:
 The final tipsy snapshot that is output is at the specified time since first perigalacticon passage.
 
 The mass, velocity, and temperature of each particle is scaled to meet the desired dynamical mass.
