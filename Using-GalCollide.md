@@ -6,7 +6,7 @@ GalCollide also includes a tool for transforming a tipsy snapshot into observati
 
 
 ## Running GalCollide
-Simply place the desired galaxy models in InitialConditions directory and specify their file names in _**Parameters.py**_. The output file name is specified along with orbital parameters in _**Parameters.py**_. Next, run _**GalCollide.py**_ to create the initial condition snapshot and other output files.
+Simply place the desired galaxy models in InitialConditions directory and specify their file names in _**Parameters.py**_. The output file name is specified along with orbital parameters in _**Parameters.py**_. Next, run _**GalCollide.py**_ to create the initial condition snapshot and other output files. Upon completion, GalCollide displays a plot of the solution to the two body problem for the IC.
 
 ### Example _**Parameters.py**_ file:
 <pre>
