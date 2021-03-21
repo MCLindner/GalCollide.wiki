@@ -10,7 +10,7 @@ run \
 then \
 **make galaxy**
 
-In order to output model in tipsy format set **OutputTipsyFile=1** in the GalaxyModel file. The output file will be called rvtipsy.00000. Any of these models that do not have a black hole component (at least for now) can be used in GalCollide.
+In order to output model in tipsy format set **OutputTipsyFile=1** in the _GalaxyModel_ file. The output file will be called _rvtipsy.00000_. Any of these models that do not have a black hole component (at least for now) can be used in GalCollide.
 
 ## Creating a custom galaxy model
 Navigate to the ./models/Usermodel folder. 
@@ -26,7 +26,7 @@ Component=Blackhole.param
 Units=Units.param
 </pre>
 
-The specified .param files must be added to the Usermodel directory. Generally it is easiest to copy them from pre-made galaxy models and change them to your specifications. For example, the amount of dark matter found in the halo is proportional to the scale velocity parameter vh found in Halo.param.
+The specified .param files must be added to the Usermodel directory. Generally it is easiest to copy them from pre-made galaxy models and change them to your specifications. For example, the amount of dark matter found in the halo is proportional to the scale velocity parameter vh found in _Halo.param_.
 
 As before, to build the galaxy run \
 **make model**
@@ -39,7 +39,7 @@ If you need to make changes to your model, run **make clean** and build the gala
 ## Example: Creating an initial condition with a gas halo
 The goal of this example is to create a galaxy model with a gaseous halo. We want this model to follow typically cosmologies, containing 84% dark matter. We start by copying all the files from the pre-made M31c_gashalo model directory to a Usermodel directory. It is useful to first generate the model, and load the snapshot into a Jupyter notebook using Pynbody in order to find the relative fraction of baryons to dark matter. From there, we can adjust them to the ratio we desire. This process, however, can be cumbersome and somewhat unintuitive. 
 
-The important files to look at during this process are Halo.param and GasHalo.param. Specifically, in Halo.param, we want to look at the scale velocity, and in Gashalo.param we want to look at the central density and sound speed parameters.
+The important files to look at during this process are _Halo.param_ and _GasHalo.param_. Specifically, in _Halo.param_, we want to look at the scale velocity, and in _Gashalo.param_ we want to look at the central density and sound speed parameters.
 
 The total mass of dark matter is proportional to the scale velocity. The total mass of gas is a little more complicated, as it depends both on the sound speed and central density. 
 
@@ -115,7 +115,7 @@ softening_radius=0.10
 
 ## Units
 Length and velocity units can be changed in _Units.param_, and default to G=1 simulation units.
-An useful output to reference is Model_Summary
+An useful output to reference is _Model_Summary_.
 <pre>
 Galaxy Model generated on host michael-manjaro
 ----------
