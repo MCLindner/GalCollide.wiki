@@ -92,6 +92,13 @@ Going forward, this simulation will be repeated using a model with a gas halo an
 
 A galaxy model was created consisting of a Sersic bulge, an exponential stellar disk, a cuspy dark matter halo, and a gas halo. This model was composed of 84% dark matter, as described in the GalactICs section of this wiki. This model was used as both galaxy models within GalCollide to setup a collision to reattempt a recreation of The Mice. The exact same param and director files were used in this simulation.
 
+![Plots](https://github.com/MCLindner/GalCollide/blob/master/Images/MiceGasPV.png)
+
+It is clear that this is not much of an improvement. However, it does provide us an interesting look into the behavior of gas in our simulations.
+
+![Plots](https://github.com/MCLindner/GalCollide/blob/master/Images/TempDensity.png)
+![Plots](https://github.com/MCLindner/GalCollide/blob/master/Images/Temps.png)
+
 ## Scaling the Mass
 As we have seen, our new galaxy model doesn't make our results any more similar to Privon et al. A new line of thinking is to scale the dynamical mass to match that used in their simulation. Doing so eliminates the need for length and velocity scaling factors.
 
