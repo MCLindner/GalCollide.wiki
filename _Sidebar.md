@@ -3,7 +3,7 @@
 
 # More Details
 
-[[How GalCollide Works]]
+[[How GalCollide Works TODO]]
 
 [[Creating Galaxy Models with GalactICs]]
 
