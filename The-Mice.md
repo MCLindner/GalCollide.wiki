@@ -89,19 +89,62 @@ This seems promising for GalCollides ability to set up initial conditions for se
 Going forward, this simulation will be repeated using a model with a gas halo and a lower mass fraction of dark matter.
 
 ## Adding in Gas
-
+### Setup
 A galaxy model was created consisting of a Sersic bulge, an exponential stellar disk, a cuspy dark matter halo, and a gas halo. This model was composed of 84% dark matter, as described in the GalactICs section of this wiki. This model was used as both galaxy models within GalCollide to setup a collision to reattempt a recreation of The Mice. The exact same param and director files were used in this simulation.
 
+### Results
 ![Plots](https://github.com/MCLindner/GalCollide/blob/master/Images/MiceGasPV.png)
 
-It is clear that this is not much of an improvement. However, it does provide us an interesting look into the behavior of gas in our simulations.
+It is clear that this is not much of an improvement. However, it does provide us an interesting look into the behavior of gas in our simulations. Note that the following plots are not in the observation frame.
 
-![Plots](https://github.com/MCLindner/GalCollide/blob/master/Images/TempDensity.png)
+We can observe the gas heating over the course of the simulation:
 ![Plots](https://github.com/MCLindner/GalCollide/blob/master/Images/Temps.png)
 
+
+Shown here is a histogram of the temperature density of the final output:
+![Plots](https://github.com/MCLindner/GalCollide/blob/master/Images/TempDensity.png)
+
+
 ## Scaling the Mass
-As we have seen, our new galaxy model doesn't make our results any more similar to Privon et al. A new line of thinking is to scale the dynamical mass to match that used in their simulation. Doing so eliminates the need for length and velocity scaling factors.
+### Setup
+As we have seen, our new galaxy model doesn't make our results any more similar to Privon et al. A new line of thinking is to scale the dynamical mass to match that used in their simulation. Doing so eliminates the need for length and velocity scaling factors. This portion of the experiment was conducted with the updated version of GalCollide, and requires an updated parameter file:
+<pre>
+#!/usr/bin/env python
+
+import pynbody
+
+# Paths to tipsy files for galaxy models
+Gal1 = pynbody.load('./InitialConditions/GasHaloICV4')
+Gal2 = pynbody.load('./InitialConditions/GasHaloICV4')
+
+# dDelta for changa param file
+dDelta = .01
+
+# Perigalactic distance in kpc
+d_perigalactic = 14.8
+
+# Initial separation distance in kpc
+initial_separation = 200
+
+# Eccentricity of system
+eccentricity = 0.99
+
+# Time in Myr since first perigalacticon passage of desired output snapshot
+time = 175
+
+# Dynamical mass of the system in kg
+mDyn = 1.312687200755e+42
+
+# Output file name
+writename = "MiceScaledMassV3"
+
+# Euler angles to transform each galaxy by
+W1, w1, i1 = 0, 4.10152, 0.261799
+W2, w2, i2 = 0, 3.49066, 0.436332
+
+# Transform galaxies by Euler angles
+transform = True
+</pre>
 
 The two body problem using the scaled models is as follows:
 ![Plots](https://github.com/MCLindner/GalCollide/blob/master/Images/TwoBodyXY_img.png)
-![Plots](https://github.com/MCLindner/GalCollide/blob/master/Images/TwoBodyYt_img.png)
