@@ -93,17 +93,13 @@ Going forward, this simulation will be repeated using a model with a gas halo an
 A galaxy model was created consisting of a Sersic bulge, an exponential stellar disk, a cuspy dark matter halo, and a gas halo. This model was composed of 84% dark matter, as described in the GalactICs section of this wiki. This model was used as both galaxy models within GalCollide to setup a collision to reattempt a recreation of The Mice. The exact same param and director files were used in this simulation.
 
 ### Results
+Again, we try to recreate the position and velocity space plots from Privon et al.:
 ![Plots](https://github.com/MCLindner/GalCollide/blob/master/Images/MiceGasPV.png)
 
-It is clear that this is not much of an improvement. However, it does provide us an interesting look into the behavior of gas in our simulations. Note that the following plots are not in the observation frame.
+It is clear that this is not much of an improvement. However, it does provide us an interesting look into the behavior of gas in our simulations. Note that the following plots are not in the observation frame. We can watch as the gas heats as the galaxies collide.
 
-We can observe the gas heating over the course of the simulation:
-![Plots](https://github.com/MCLindner/GalCollide/blob/master/Images/Temps.png)
-
-
-Shown here is a histogram of the temperature density of the final output:
+Shown here is a histogram of the temperature density of the system over the course of the simulation:
 ![Plots](https://github.com/MCLindner/GalCollide/blob/master/Images/TempDensity.png)
-
 
 ## Scaling the Mass
 ### Setup
