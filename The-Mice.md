@@ -91,3 +91,4 @@ Going forward, this simulation will be repeated using a model with a gas halo an
 
 A galaxy model was created consisting of a Sersic bulge, an exponential stellar disk, a cuspy dark matter halo, and a gas halo. This model was composed of 84% dark matter, as described in the GalactICs section of this wiki. This model was used as both galaxy models within GalCollide to setup a collision to reattempt a recreation of The Mice.
 
+## Scaling the Mass
