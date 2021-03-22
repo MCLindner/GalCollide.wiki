@@ -116,6 +116,8 @@ To use ChaNGa in parallel, run
 Once finished, you can place the ChaNGa output files into the data directory and run _**MakeMovie.py**_ to create a .gif of the interaction, which will be saved in the Animations directory.
 
 ## Transforming to observation frame:
+Note - this is going to be integrated into the main GalCollide functionality.
+
 Move your ChaNGa outputs to the Data directory (or wherever, just specify the path in _**ObservationParameters.py**_). To transform a tipsy snapshot 
 (_**writename.tipsy**_) into the observation frame of reference, specify viewing angles in _**ObservationParameters.py**_. These viewing angles are the typical Euler angles relative to the orbital frame, and are defined as follows:
 
