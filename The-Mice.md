@@ -94,3 +94,7 @@ A galaxy model was created consisting of a Sersic bulge, an exponential stellar 
 
 ## Scaling the Mass
 As we have seen, our new galaxy model doesn't make our results any more similar to Privon et al. A new line of thinking is to scale the dynamical mass to match that used in their simulation. Doing so eliminates the need for length and velocity scaling factors.
+
+The two body problem using the scaled models is as follows:
+![Plots](https://github.com/MCLindner/GalCollide/blob/master/Images/TwoBodyXY_img.png)
+![Plots](https://github.com/MCLindner/GalCollide/blob/master/Images/TwoBodyYt_img.png)
