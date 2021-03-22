@@ -8,4 +8,4 @@
 [[Creating Galaxy Models with GalactICs]]
 
 # Examples
-[[Examples]]
+[[The Mice]]
