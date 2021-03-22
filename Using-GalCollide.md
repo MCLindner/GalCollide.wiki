@@ -1,6 +1,6 @@
 GalCollide combines galaxy models to create an initial condition for a collision. Two given galaxy models are placed in a Keplerian orbit defined by various orbital parameters, and combined into a tipsy snapshot. This snapshot can then be integrated using ChaNGa.
 
-GalCollide currently supports stars, dark matter, and gas. If the initial conditions do contain gas, GalCollide will automatically account for it. Note that gas is not scale free.
+GalCollide currently supports stars, dark matter, and gas. If the initial conditions do contain gas, GalCollide will automatically account for it. Note that gas is not scale free. Attention must be paid to units if gas is involved. Currently GalCollide matches the default units GalactICs writes out in.
 
 GalCollide also includes a tool for transforming a tipsy snapshot into observation coordinates by transforming them by the typical _Euler angles_. Additionally, GalCollide includes a tool for creating animated .gif files from the .ppm files output by ChaNGa.
 
