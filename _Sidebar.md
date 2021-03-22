@@ -3,4 +3,9 @@
 
 # More Details
 
-[[How GalCOllide Works]]
+[[How GalCollide Works]]
+
+[[Creating Galaxy Models with GalactICs]]
+
+# Examples
+[[Examples]]
