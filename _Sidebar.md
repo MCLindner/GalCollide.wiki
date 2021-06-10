@@ -5,6 +5,6 @@
 [[Creating Galaxy Models with GalactICs]]
 
 # Analysis
-[[The Mice V1]]
+[[The Mice]]
 [[Comparison of Galaxy Models]]
 [[Varying Initial Separations]]
