@@ -6,5 +6,7 @@
 
 # Analysis
 [[The Mice]]
+
 [[Comparison of Galaxy Models]]
+
 [[Varying Initial Separations]]
