@@ -2,9 +2,9 @@
 [[Using GalCollide]]
 
 # More Details
-[[Comparison of Galaxy Models]]
-
 [[Creating Galaxy Models with GalactICs]]
 
-# Examples
-[[The Mice]]
+# Analysis
+[[The Mice V1]]
+[[Comparison of Galaxy Models]]
+[[Varying Initial Separations]]
