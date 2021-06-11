@@ -6,3 +6,5 @@ Velocity profiles for Identikit galaxy model (disk component in progress):
 Velocity profile for GalCollide galaxy model (see [documentation](https://github.com/MCLindner/GalCollide/wiki/Creating-Galaxy-Models-with-GalactICS)):
 
 ![VCIRC](https://github.com/MCLindner/GalCollide/blob/master/Images/V_circ.png)
+
+If the velocity profiles are found to be notably different, this could explain the differences in velocity dispersion between Identikit and GalCollide.
