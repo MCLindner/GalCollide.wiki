@@ -8,3 +8,5 @@ The initial separation of galaxies has a large effect on the morphology of the f
 
 ### Initial separation of 400 kpc:
 ![100](https://github.com/MCLindner/GalCollide/blob/master/Images/MiceNoGas400Adjusted.png)
+
+Differing initial separations could explain the inconsistencies between Identikit and GalCollide simulations of The Mice.
