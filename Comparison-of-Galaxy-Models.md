@@ -10,4 +10,8 @@ Total velocity profile for GalCollide galaxy model, created with GalactICs (see 
 
 ![VCIRC](https://github.com/MCLindner/GalCollide/blob/master/Images/V_circ.png)
 
+We see that the maximum velocity is of the same order of magnitude as the that of the Identkit model.
+
 If the velocity profiles are found to be notably different, this could explain the differences in velocity dispersion between Identikit and GalCollide simulations. The effects of Plummer softening should be too small to make a significant difference in velocity the velocity dispersion of the final snapshots. 
+
+## Density Profiles
