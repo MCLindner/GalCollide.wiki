@@ -1,5 +1,5 @@
 ## Circular Velocity
-Significant differences were found between GalCollide and Identikit simulations of The Mice. To explain this, we are exploring the differences in galaxy models used.
+Significant differences were found between GalCollide and Identikit simulations of The Mice, despite the orbital parameters used being nearly identical. To explain this, we are exploring the differences in galaxy models used in the construction of our initial conditions.
 
 A plot representative of the circular velocities as a function of radius for each component present in the galaxy models used with Identikit 3 was created:
 
@@ -13,6 +13,8 @@ Total velocity profile for GalCollide galaxy model, created with GalactICs (see 
 
 ![VCIRC](https://github.com/MCLindner/GalCollide/blob/master/Images/V_circ.png)
 
-As we can see, although the maximum velocity is of the same order of magnitude as the that of the Identkit model, this galaxy model has a much more centrally concentrated circular velocity.
+As we can see, although the maximum velocity is of the same order of magnitude as the that of the Identkit model, this galaxy model has a much more centrally concentrated circular velocity distribution.
 
-As the velocity profiles are found to be notably different, this could explain the differences in velocity dispersion between Identikit and GalCollide simulations. Note that the effects of Plummer softening should be too small to make a significant difference in velocity the velocity dispersion of the final snapshots. Going forward, a new galaxy model will be created to closer match that used in Identikit. 
+As the velocity profiles are found to be notably different, this could explain the differences in behavior between Identikit and GalCollide simulations. Note that the effects of Plummer softening should be too small to make a significant difference in velocity the velocity dispersion of the final snapshots. 
+
+Going forward, a new galaxy model will be created to closer match that used in Identikit. To do so, a program will be written to use Markov Chain Monty Carlo methods to optimize iteratively constructed galaxy models created using GalactICs, stopping when we converge on a model similar to what we desire. This model will still contain 84% dark matter, which is one notable difference from the Identikit model that will be preserved. 
