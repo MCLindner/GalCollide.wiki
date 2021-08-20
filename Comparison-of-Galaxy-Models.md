@@ -1,15 +1,18 @@
 ## Circular Velocity
 Significant differences were found between GalCollide and Identikit simulations of The Mice. To explain this, we are exploring the differences in galaxy models used.
 
-Velocity profiles for Identikit galaxy model (disk component in progress):
-![IdentikitModels](https://github.com/MCLindner/GalCollide/blob/master/Images/IdentikitModels.png)
+A plot representative of the circular velocities as a function of radius for each component present in the galaxy models used with Identikit 3 was created:
 
-Circular velocity was calculated for each component using provided models [here](https://github.com/privong/IdentikitModels), and accounting for Plummer softening. Length and mass scaling factors given in the Identikit simulation of The Mice were used to move from simulation units to physical units.
+![Plots](https://github.com/MCLindner/GalCollide/blob/master/Images/CircularVelIDK.png)
+
+This plot serves as a reproduction of one given in [CITE]
+The spherical components, the bulge and halo, were created though interpolation of numerical profile files given [here](https://github.com/privong/IdentikitModels), and accounting for Plummer softening. The disk component was determined by subtracting the numerical components from a spherical approximation of the total galaxy model, as given by [EQUATION].
+The axes are scaled from simulation units to physical units with scale parameters that were used for The Mice galaxies in [CITE]. The goal behind this reproduction was to create circular velocity plots for this model in physical units to explain discrepancies between Identikit simulations of The Mice and those conducted with GalCollide. 
 
 Total velocity profile for GalCollide galaxy model, created with GalactICs (see [documentation](https://github.com/MCLindner/GalCollide/wiki/Creating-Galaxy-Models-with-GalactICS)):
 
 ![VCIRC](https://github.com/MCLindner/GalCollide/blob/master/Images/V_circ.png)
 
-We see that the maximum velocity is of the same order of magnitude as the that of the Identkit model.
+As we can see, although the maximum velocity is of the same order of magnitude as the that of the Identkit model, this galaxy model has a much more centrally concentrated circular velocity.
 
-If the velocity profiles are found to be notably different, this could explain the differences in velocity dispersion between Identikit and GalCollide simulations. The effects of Plummer softening should be too small to make a significant difference in velocity the velocity dispersion of the final snapshots. 
+As the velocity profiles are found to be notably different, this could explain the differences in velocity dispersion between Identikit and GalCollide simulations. Note that the effects of Plummer softening should be too small to make a significant difference in velocity the velocity dispersion of the final snapshots. 
