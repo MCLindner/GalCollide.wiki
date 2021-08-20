@@ -7,7 +7,7 @@ A plot representative of the circular velocities as a function of radius for eac
 
 This plot serves as a reproduction of one given in [Barnes and Hibbard (2008)](https://arxiv.org/pdf/0811.3039.pdf).
 The spherical components, the bulge and halo, were created though interpolation of numerical profile files given [here](https://github.com/privong/IdentikitModels), and accounting for Plummer softening. The disk component was determined by subtracting the numerical components from a spherical approximation of the total galaxy model, as described in appendix A of Barnes and Hibbard (2008).
-The axes are scaled from simulation units to physical units with scale parameters that were used for The Mice galaxies in [Privon (2013)](https://arxiv.org/pdf/1305.5865.pdf). The goal behind this reproduction was to create circular velocity plots for this model in physical units to explain discrepancies between Identikit simulations of The Mice and those conducted with GalCollide. 
+The axes are scaled from simulation units to physical units with velocity and length scale factors that were used for The Mice galaxies in [Privon (2013)](https://arxiv.org/pdf/1305.5865.pdf). The goal behind this reproduction was to create circular velocity plots for this model in physical units to explain discrepancies between Identikit simulations of The Mice and those conducted with GalCollide. 
 
 Total circular velocity profile for GalCollide galaxy model, created with GalactICs (see [documentation](https://github.com/MCLindner/GalCollide/wiki/Creating-Galaxy-Models-with-GalactICS)):
 
