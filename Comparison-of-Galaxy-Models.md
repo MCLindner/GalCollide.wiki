@@ -1,5 +1,5 @@
 ## Circular Velocity
-Significant differences were found between GalCollide and Identikit simulations of The Mice, despite the orbital parameters used being nearly identical. To explain this, we are exploring the differences in galaxy models used in the construction of our initial conditions.
+Significant differences were found between GalCollide and Identikit simulations of The Mice, despite the orbital parameters used being nearly identical (see our [paper](https://github.com/MCLindner/GalCollide/blob/master/Journal_Paper.pdf) documenting these differences). To explain this, we are exploring the differences in galaxy models used in the construction of our initial conditions.
 
 A plot representative of the circular velocities as a function of radius for each component present in the galaxy models used with the Identikit software pacakge was created:
 
