@@ -15,4 +15,4 @@ Total velocity profile for GalCollide galaxy model, created with GalactICs (see 
 
 As we can see, although the maximum velocity is of the same order of magnitude as the that of the Identkit model, this galaxy model has a much more centrally concentrated circular velocity.
 
-As the velocity profiles are found to be notably different, this could explain the differences in velocity dispersion between Identikit and GalCollide simulations. Note that the effects of Plummer softening should be too small to make a significant difference in velocity the velocity dispersion of the final snapshots. 
+As the velocity profiles are found to be notably different, this could explain the differences in velocity dispersion between Identikit and GalCollide simulations. Note that the effects of Plummer softening should be too small to make a significant difference in velocity the velocity dispersion of the final snapshots. Going forward, a new galaxy model will be created to closer match that used in Identikit. 
